@@ -1,0 +1,32 @@
+# Maddama
+
+> Maddama is a Strategy + Creative Brand Studio based in Paris, France, founded by creative strategist Alice Bronchain, who has spent nearly 10 years helping brands become more distinctive and valuable in the eyes of consumers through sharp strategy, creative design and smart innovation. It helps brands - from independent labels to large international groups, from mass-market to ultra-luxury - with brand strategy and positioning, brand identity, brand and portfolio architecture, naming, foresight and trends, consumer insights, innovation, creative direction, workshops and training. The site is bilingual: French (primary) and English.
+
+Maddama - Studio de marque Stratégique + Créatif à Paris, fondé par Alice Bronchain (planneur stratégique créative) qui, depuis près de 10 ans, aide les marques à affirmer leur singularité et renforcer leur désirabilité : stratégie et positionnement de marque, identité, architecture de marque et de gamme, naming, tendances et prospective, insights consommateurs, innovation, direction créative, ateliers et formations.
+
+Services are organised in four practices:
+- **Intel - Market, insights & trends**: strategic monitoring, market and competition analysis, target definition and personae, consumer interviews, customer journey, trend and innovation reports, brand audit, strategic benchmark.
+- **Foresight - Strategy & innovation**: brand strategy, activation and targeting strategy, brand positioning and brand platform, brand and portfolio architecture, blue-ocean exploration, brand adaptation to new markets and audiences, future scenarios.
+- **Studio - Concepts & visuals**: internal communication and employer branding, external communication and advertising, logo and visual identity, branding and rebranding, brand book and guidelines, big idea and activation concepts, pitch decks, motion design, creative briefs.
+- **Lab - Workshops**: participative workshops, strategic and creative brainstorming, workshop design and moderation, product and service innovation sprints.
+
+Sectors served include wine & spirits, mobility, charity, beauty and cosmetics, food & beverages, banking and insurance, consumer goods (FMCG), health, B2B industry, luxury, pets and travel. Brands Maddama has worked with (client logos and case studies on the site) include L'Oréal, Lindt, Royal Canin, Piaget, AXA, BIC, Valentino, Danone, Nestlé, Yves Rocher, Coca-Cola, Sanofi, Coty, Nivea, Tropicana, Crédit Mutuel, Savencia, Bjorg, Alvalle, Materne, Marionnaud, Carambar, Kressmann, Helena Rubinstein, General d'Optique and Vinci Airport.
+
+## Pages (English)
+- [Home](https://maddama.fr/): who Maddama is, what it does, sectors, clients and testimonials from agency leaders (Keemia, Jeff, VMLY&R, Labbrand)
+- [Services](https://maddama.fr/Services.html): the four practices (Intel, Foresight, Studio, Lab) and their tools
+- [Case studies](https://maddama.fr/case-studies.html): 25 brand projects with the challenge, the work done and the output
+- [FAQ](https://maddama.fr/faq.html): how a project runs (contact, brief recap, proposal, walkthrough call, kick-off), what you get at the end, small projects, "just a logo", use of AI, budget
+- [Contact](https://maddama.fr/Contact.html): contact form
+- [Legal notice & privacy policy](https://maddama.fr/legal.html)
+
+## Pages (français)
+- [Accueil](https://maddama.fr/index-fr.html) : qui est Maddama, ce que fait le studio, secteurs, clients et témoignages
+- [Services](https://maddama.fr/Services-fr.html) : les quatre pôles (Intel, Foresight, Studio, Lab) et leurs outils
+- [Études de cas](https://maddama.fr/case-studies-fr.html) : 25 projets de marque, du défi au livrable
+- [FAQ](https://maddama.fr/faq-fr.html) : déroulé d'un projet, livrables, petits projets, « juste un logo », usage de l'IA, budget
+- [Contact](https://maddama.fr/Contact-fr.html) : formulaire de contact
+- [Mentions légales & confidentialité](https://maddama.fr/legal-fr.html)
+
+## Optional
+- [Sitemap](https://maddama.fr/sitemap.xml)

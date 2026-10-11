@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://maddama.fr/index-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/Services-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/Services-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/Services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/Services.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/Services.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/Services-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/Services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/Services.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/case-studies-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/case-studies-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/case-studies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/case-studies.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/case-studies.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/case-studies-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/case-studies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/case-studies.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/faq-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/faq-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/faq.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/faq.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/faq-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/faq.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/Contact-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/Contact-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/Contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/Contact.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/Contact.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/Contact-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/Contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/Contact.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/legal-fr.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/legal-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/legal.html"/>
+  </url>
+  <url>
+    <loc>https://maddama.fr/legal.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://maddama.fr/legal-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://maddama.fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maddama.fr/legal.html"/>
+  </url>
+</urlset>

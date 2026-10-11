@@ -1,0 +1,29 @@
+# robots.txt - https://maddama.fr
+# Policy chosen by the site owner (2026-09-26): search engines and AI search / answer engines are welcome
+# (they can cite and link to this site); crawlers that collect content to TRAIN AI models are not.
+# Crawler reference: see the operators' own documentation (OpenAI, Anthropic, Google, Apple, Meta, Amazon, Mistral, Common Crawl).
+
+# --- AI model-training crawlers: blocked ---
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: MistralAI-Training
+User-agent: Coherebot
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+# --- Everyone else: allowed ---
+# Includes Googlebot (Search, AI Overviews, AI Mode), Bingbot (Bing, Copilot), Applebot, OAI-SearchBot and
+# ChatGPT-User (ChatGPT search), Claude-SearchBot and Claude-User, PerplexityBot, Meta-WebIndexer,
+# Amzn-SearchBot, DuckAssistBot, MistralAI-Index and MistralAI-User.
+User-agent: *
+# Machine-readable usage preference (Cloudflare "Content Signals" proposal; ignored by crawlers that don't support it)
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://maddama.fr/sitemap.xml
