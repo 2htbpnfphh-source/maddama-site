@@ -247,6 +247,7 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
   .cb-form { margin-bottom: 0; }
+  .cb-br { display: none; }   /* phones: the sentence wraps by itself */
   .cb-intro { flex: none; }
   .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
@@ -315,6 +316,10 @@ a.cta-item:nth-child(3) .cta-image img { transform: none; }
   body.locked .hero ~ :not(.welcome-section) { visibility: hidden; }
   /* FR / + appear once the stone logo has split (like the menu on a computer) */
   html:not(.menu-on) .mobile-header-right { opacity: 0; pointer-events: none; }
+  /* the intro and the welcome screen fill the whole screen whatever the phone (100lvh also covers the area under the toolbars of an iPhone); the page below only shows when scrolling */
+  main > .hero, main > .welcome-section { height: 100vh; height: 100lvh; }
+  /* while the stone logo splits, the welcome screen shows through at once (the black of the intro used to hide it until the intro unlocked) */
+  body.locked .hero:has(#set5.split) { background: transparent; }
   .mobile-header-right { transition: opacity 0.6s ease 0.8s; }
 }
 /* the Services picture of the last screen: 30 points lower in the picture, so it sits higher in the frame (frame unchanged) */
@@ -2932,7 +2937,7 @@ header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !importan
   <div class="cb-inner">
     <div class="cb-intro">
       <h2 class="cb-title" id="cbTitle">Need a hand?</h2>
-      <p class="cb-text">Whether you have a brief ready to go or a question,<br>this is the place to start.</p>
+      <p class="cb-text">Whether you have a brief ready to go or a question, <br class="cb-br">this is the place to start.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">

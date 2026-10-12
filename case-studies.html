@@ -595,6 +595,7 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
   .cb-form { margin-bottom: 0; }
+  .cb-br { display: none; }   /* phones: the sentence wraps by itself */
   .cb-intro { flex: none; }
   .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
@@ -2167,7 +2168,7 @@ header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !importan
   <div class="cb-inner">
     <div class="cb-intro">
       <h2 class="cb-title" id="cbTitle">Need a hand?</h2>
-      <p class="cb-text">Whether you have a brief ready to go or a question,<br>this is the place to start.</p>
+      <p class="cb-text">Whether you have a brief ready to go or a question, <br class="cb-br">this is the place to start.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">

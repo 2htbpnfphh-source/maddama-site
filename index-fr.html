@@ -315,6 +315,10 @@ a.cta-item:nth-child(3) .cta-image img { transform: none; }
   body.locked .hero ~ :not(.welcome-section) { visibility: hidden; }
   /* FR / + appear once the stone logo has split (like the menu on a computer) */
   html:not(.menu-on) .mobile-header-right { opacity: 0; pointer-events: none; }
+  /* the intro and the welcome screen fill the whole screen whatever the phone (100lvh also covers the area under the toolbars of an iPhone); the page below only shows when scrolling */
+  main > .hero, main > .welcome-section { height: 100vh; height: 100lvh; }
+  /* while the stone logo splits, the welcome screen shows through at once (the black of the intro used to hide it until the intro unlocked) */
+  body.locked .hero:has(#set5.split) { background: transparent; }
   .mobile-header-right { transition: opacity 0.6s ease 0.8s; }
 }
 /* the Services picture of the last screen: 30 points lower in the picture, so it sits higher in the frame (frame unchanged) */
