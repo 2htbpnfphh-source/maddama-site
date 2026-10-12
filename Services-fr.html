@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="fr" href="https://maddama.fr/Services-fr.html">
 <link rel="alternate" hreflang="en" href="https://maddama.fr/Services.html">
 <link rel="alternate" hreflang="x-default" href="https://maddama.fr/Services.html">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maddama">
 <meta property="og:title" content="Services : Intel, Foresight, Studio &amp; Lab | Maddama">
@@ -146,7 +146,7 @@
       "item": {
        "@type": "Service",
        "name": "Foresight - Stratégie & Innovation",
-       "description": "Un pas en arrière, 3 bonds en avant. - Stratégie de marque, Stratégie d'activation / ciblage, Positionnement de marque, Plateforme de marque, Manifesto de marque/li> Architecture de marque / gamme, Exploration Blue Ocean, Adaptation de marque (nouveau marché, cibles), Futurs scénarios & anticipation de besoins.",
+       "description": "Un pas en arrière, 3 bonds en avant - Stratégie de marque, Stratégie d'activation / ciblage, Positionnement de marque, Plateforme de marque, Manifesto de marque, Architecture de marque / gamme, Exploration Blue Ocean, Adaptation de marque (nouveau marché, cibles), Futurs scénarios & anticipation de besoins.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -158,7 +158,7 @@
       "item": {
        "@type": "Service",
        "name": "Studio - Concepts & Visuels",
-       "description": "De la pensée à la réalité: donner corps aux idées. - Communication interne & Marque employeur, Communication externe & Publicité, Logotype & Animation de logotype, Conception graphique & identité visuelle, Branding / Rebranding, Développement d'éléments de communication, Templates de marque, Réalisation de Pitch Deck (fond & forme), Brand Book & Charte graphique, Big idea, Concept publicitaire & d'activation, Hierarchie de message, Motion Design & Création vidéo, Brief créatif.",
+       "description": "De la pensée à la réalité : donner corps aux idées - Communication interne & Marque employeur, Communication externe & Publicité, Branding / Rebranding, Direction artistique & Création d'assets de marque, Création & Animation de logotype, Réalisation de Pitch Deck (fond & forme), Brand Book & Charte graphique, Big idea & Key visual, Concept publicitaire & d'activation, Hiérarchisation de message, Motion design, Brief créatif.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -170,7 +170,7 @@
       "item": {
        "@type": "Service",
        "name": "Lab - Workshops",
-       "description": "Boostez vos idées à l'intelligence collective. - Participant actif - collaboratif au workshop, Brainstorming stratégique / créatif, Création & animation de workshops, Workshop créatif / stratégique / d'innovation, Innovation service / produit.",
+       "description": "Boostez vos idées à l'intelligence collective - Participant actif - collaboratif au workshop, Brainstorming stratégique / créatif, Création & animation de workshops, Workshop créatif / stratégique / d'innovation, Innovation service / produit.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -286,11 +286,11 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
 /* contact band = footer of Home, Services, Case Studies, FAQ: black, white text */
 .contact-band { background: #000; color: #fff; padding: calc(64 * var(--u)) calc(70 * var(--u)); box-sizing: border-box; font-family: var(--font-base); text-align: left; width: 100%; align-self: stretch; }
 .contact-band * { box-sizing: border-box; }
-.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: center; gap: calc(70 * var(--u)); }
+.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: flex-end; gap: calc(70 * var(--u)); }
 .cb-intro { flex: 0 0 calc(340 * var(--u)); }
-.cb-title { font-size: calc(40 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
+.cb-title { font-size: calc(28 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
 .cb-text { font-size: calc(14 * var(--u)); line-height: 1.55; color: #cfcfcf; margin: 0; text-wrap: balance; text-wrap: pretty; }   /* no orphan word on the last line */
-.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0; }
+.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0 0 calc(-30 * var(--u)); }   /* the fields end level with the last line of the text (the status line below them takes the 34) */
 .cb-field { display: flex; flex-direction: column; min-width: 0; }
 .cb-sr { position: absolute; width: calc(1 * var(--u)); height: calc(1 * var(--u)); padding: 0; margin: calc(-1 * var(--u)); overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .cb-field input, .cb-field textarea { display: block; width: 100%; height: calc(36 * var(--u)); background: transparent; border: none; border-bottom: calc(1 * var(--u)) solid #8a8a8a; border-radius: 0; color: #fff; font-family: inherit; font-size: calc(15 * var(--u)); line-height: calc(20 * var(--u)); padding: calc(8 * var(--u)) 0; outline: none; transition: border-color 0.3s ease; }   /* like the Contact page: white text on a line (owner, 2026-10-04) */
@@ -316,8 +316,9 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-linkedin a { margin-top: calc(22 * var(--u)); }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
+  .cb-form { margin-bottom: 0; }
   .cb-intro { flex: none; }
-  .cb-title { font-size: calc(30 * var(--u)); }
+  .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
   .cb-submit { width: 100%; }
   .cb-status { min-height: 0; }
@@ -1084,6 +1085,18 @@ footer {
 }
 
 </style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Aller au contenu</a>
@@ -1153,7 +1166,7 @@ footer {
         <div class="service-content">
             <h2 class="service-title">Intel - Marché, Insights & Tendances</h2>
             <div class="service-subtitle">Rendre l'inconnu connu</div>
-            <p class="service-description">Comment affirmer que cette voie est la bonne si vous n'avez jamais exploré celles d'à côté ? Et s'il existait un chemin plus juste, plus adapté ? Pour être certain de se diriger tout droit vers son objectif, il faut d'abord accepter de se perdre dans l'infini des possibilités. Tel un couturier face à un étal de tissus sans fin en quête de la pièce rare, il nous faut tout regarder, tout évaluer, tout ressentir, imaginer chaque assemblage possible pour être en capacité, au final, de faire un choix éclairé.</p>
+            <p class="service-description">Comment affirmer que cette voie est la bonne si vous n'avez jamais exploré celles d'à côté ? Et s'il existait un chemin plus juste, plus adapté ? Pour être certain de se diriger droit vers son objectif, il faut d'abord accepter de se perdre dans l'infini des possibilités. Tout comme le mosaïste ose s'aventurer parmi tous les morceaux brisés : il nous faut tout regarder, tout évaluer, imaginer chaque assemblage pour être en capacité de faire un choix éclairé & créer une œuvre qui fait sens.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-1">Découvrir nos outils →</p>
         </div>
     </div>
@@ -1183,7 +1196,7 @@ footer {
         <img src="images/FORESIGHT-DIAMOND.webp" alt="" class="service-image" loading="lazy" decoding="async">
         <div class="service-content">
             <h2 class="service-title">Foresight - Stratégie & Innovation</h2>
-            <div class="service-subtitle">Un pas en arrière, 3 bonds en avant. </div>
+            <div class="service-subtitle">Un pas en arrière, 3 bonds en avant</div>
             <p class="service-description">Tout artisan connaît le danger d'agir avant de réfléchir : couper trop vite, trop près de la matière, c'est risquer d'en gâcher le potentiel plutôt que de le révéler. Pour façonner & affiner sa vision, il faut prendre le temps, du recul et observer la pièce dans son ensemble : sa texture, sa structure, la direction qu'elle veut naturellement prendre. La stratégie fonctionne de la même manière. Ce n'est qu'avec cette distance que l'on peut entrevoir le chemin qui transformera la matière brute en un objet singulier, digne d'intérêt.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-2">Découvrir nos outils →</p>
         </div>
@@ -1197,7 +1210,7 @@ footer {
                     <li>Stratégie d'activation / ciblage</li>
                     <li>Positionnement de marque</li>
                     <li>Plateforme de marque</li>
-                    <li>Manifesto de marque/li>
+                    <li>Manifesto de marque</li>
                     <li>Architecture de marque / gamme</li>
                     <li>Exploration Blue Ocean</li>
                     <li>Adaptation de marque (nouveau marché, cibles)</li>
@@ -1214,8 +1227,8 @@ footer {
         <img src="images/FABRIC-STUDIO.webp" alt="" class="service-image" loading="lazy" decoding="async">
         <div class="service-content">
             <h2 class="service-title">Studio - Concepts & Visuels</h2>
-            <div class="service-subtitle">De la pensée à la réalité: donner corps aux idées. </div>
-            <p class="service-description">Vos idées ne devraient pas rester enfermées dans un coin de votre tête. Elles méritent d'exister en réel, en visuels, en expériences que l'on peut voir, vivre & ressentir. Que ce soit (re)construire une identité visuelle ou sémantique qui vous ressemble enfin, concevoir une campagne qui sort du lot, imaginer un concept qui fait déjà parler de vous ou renouer avec votre audience via un rebranding qui reflète ce que vous êtes devenus: le Studio, c'est exactement là où le tissu se taille, se coud & se façonne pour devenir palpable.</p>
+            <div class="service-subtitle">De la pensée à la réalité : donner corps aux idées</div>
+            <p class="service-description">Vos idées ne devraient pas rester enfermées dans un coin de votre tête. Elles méritent d'exister en visuels, en campagnes, en expériences que l'on peut voir, vivre, ressentir. Que ce soit pour construire une identité qui vous ressemble enfin, concevoir une campagne qui sort du lot, imaginer un concept qui fait déjà parler de vous ou renouer avec votre audience via un rebranding qui reflète ce que vous êtes devenus : le Studio, c'est exactement là où le tissu se taille, se coud & se façonne pour faire de votre identité une réalité palpable.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-3">Découvrir nos outils →</p>
         </div>
     </div>
@@ -1226,17 +1239,15 @@ footer {
                 <ul class="tools-list-items">
                     <li>Communication interne & Marque employeur</li>
                     <li>Communication externe & Publicité</li>
-                    <li>Logotype & Animation de logotype</li>
-                    <li>Conception graphique & identité visuelle</li>
                     <li>Branding / Rebranding</li>
-                    <li>Développement d'éléments de communication</li>
-                    <li>Templates de marque</li>
+                    <li>Direction artistique & Création d'assets de marque</li>
+                    <li>Création & Animation de logotype</li>
                     <li>Réalisation de Pitch Deck (fond & forme)</li>
                     <li>Brand Book & Charte graphique</li>
-                    <li>Big idea</li>
+                    <li>Big idea & Key visual</li>
                     <li>Concept publicitaire & d'activation</li>
-                    <li>Hierarchie de message</li>
-                    <li>Motion Design & Création vidéo</li>
+                    <li>Hiérarchisation de message</li>
+                    <li>Motion design</li>
                     <li>Brief créatif</li>
                 </ul>
             </div>
@@ -1250,8 +1261,8 @@ footer {
         <img src="images/ARGILE-LAB.webp" alt="" class="service-image" loading="lazy" decoding="async">
         <div class="service-content">
             <h2 class="service-title">Lab - Workshops</h2>
-            <div class="service-subtitle">Boostez vos idées à l'intelligence collective. </div>
-            <p class="service-description">Si les bonnes idées peuvent surgir de n'importe où, nous ne comptons pas sur le hasard pour les trouver. Nous réunissons les bonnes personnes, brisons les silos & enrichissons les idées pour façonner des projets que vous serez réellement impatients de concrétiser. Qu'il s'agisse d'un atelier stratégique pour bâtir une vision commune & aligner vos équipes, d'une session d'innovation ou créative pour explorer des territoires inédits : le Lab est là où l'énergie et les idées se créent et sont conçues pour prospérer.</p>
+            <div class="service-subtitle">Boostez vos idées à l'intelligence collective</div>
+            <p class="service-description">Si les bonnes idées peuvent surgir de n'importe où, nous ne comptons pas sur le hasard pour les trouver. Nous réunissons les bonnes personnes, brisons les silos & enrichissons les idées pour façonner des projets que vous serez réellement impatients de concrétiser. Qu'il s'agisse d'un atelier stratégique pour bâtir une vision commune & aligner vos équipes, d'une session d'innovation ou créative pour explorer des territoires inédits : le Lab est là où l'énergie et les idées se créent.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-4">Découvrir nos outils →</p>
         </div>
     </div>
@@ -1278,8 +1289,8 @@ footer {
 <section class="contact-band" aria-labelledby="cbTitle">
   <div class="cb-inner">
     <div class="cb-intro">
-      <h2 class="cb-title" id="cbTitle">Besoin d'un<br>coup de main ?</h2>
-      <p class="cb-text">Que vous ayez un brief déjà prêt, une question ou que l'on réfléchisse à votre projet, c'est par ici que ça se fait.</p>
+      <h2 class="cb-title" id="cbTitle">Besoin d'un coup de main ?</h2>
+      <p class="cb-text">Que vous ayez un brief déjà prêt ou une question, c'est par ici que ça se fait.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">

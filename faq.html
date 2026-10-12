@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="fr" href="https://maddama.fr/faq-fr.html">
 <link rel="alternate" hreflang="en" href="https://maddama.fr/faq.html">
 <link rel="alternate" hreflang="x-default" href="https://maddama.fr/faq.html">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maddama">
 <meta property="og:title" content="FAQ : Your legit questions, our honest answers | Maddama">
@@ -147,7 +147,7 @@
      "name": "My project is modest or my request isn't very sexy, but I need help",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sometimes we don't dare knock on an agency's door, afraid we'll seem out of place. We tell ourselves our project is too much, not enough, too \"this\" not enough \"that\" to deserve real support. Let us put your mind at ease right away: at Maddama, what matters most is helping you overcome your challenges. Our job is to find the right solutions to unblock your path and help your brand keep thriving until it reaches its full potential, seamlessly. Here, there's no \"too big,\" no \"too small,\" no \"too shiny\" or \"too niche\": everyone's welcome. At Maddama, we love a good challenge, so whatever your project is, we'll be happy to help!"
+      "text": "Sometimes we don't dare knock on an agency's door, afraid we'll seem out of place. We tell ourselves our project is too \"this\", not enough \"that\" to deserve a real support. Let us put your mind at ease right away: at Maddama, what matters most is helping you overcome your challenges. Our job is to find the right solutions to unblock your path and help your brand keep thriving until it reaches its full potential, seamlessly. Here, there's no \"too big,\" no \"too small,\" no \"too shiny\" or \"too niche\": everyone's welcome. At Maddama, we love a good challenge, so whatever your project is, we'll be happy to help!"
      }
     },
     {
@@ -283,11 +283,11 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
 /* contact band = footer of Home, Services, Case Studies, FAQ: black, white text */
 .contact-band { background: #000; color: #fff; padding: calc(64 * var(--u)) calc(70 * var(--u)); box-sizing: border-box; font-family: var(--font-base); text-align: left; width: 100%; align-self: stretch; }
 .contact-band * { box-sizing: border-box; }
-.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: center; gap: calc(70 * var(--u)); }
+.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: flex-end; gap: calc(70 * var(--u)); }
 .cb-intro { flex: 0 0 calc(340 * var(--u)); }
-.cb-title { font-size: calc(40 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
+.cb-title { font-size: calc(28 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
 .cb-text { font-size: calc(14 * var(--u)); line-height: 1.55; color: #cfcfcf; margin: 0; text-wrap: balance; text-wrap: pretty; }   /* no orphan word on the last line */
-.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0; }
+.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0 0 calc(-30 * var(--u)); }   /* the fields end level with the last line of the text (the status line below them takes the 34) */
 .cb-field { display: flex; flex-direction: column; min-width: 0; }
 .cb-sr { position: absolute; width: calc(1 * var(--u)); height: calc(1 * var(--u)); padding: 0; margin: calc(-1 * var(--u)); overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .cb-field input, .cb-field textarea { display: block; width: 100%; height: calc(36 * var(--u)); background: transparent; border: none; border-bottom: calc(1 * var(--u)) solid #8a8a8a; border-radius: 0; color: #fff; font-family: inherit; font-size: calc(15 * var(--u)); line-height: calc(20 * var(--u)); padding: calc(8 * var(--u)) 0; outline: none; transition: border-color 0.3s ease; }   /* like the Contact page: white text on a line (owner, 2026-10-04) */
@@ -313,8 +313,9 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-linkedin a { margin-top: calc(22 * var(--u)); }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
+  .cb-form { margin-bottom: 0; }
   .cb-intro { flex: none; }
-  .cb-title { font-size: calc(30 * var(--u)); }
+  .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
   .cb-submit { width: 100%; }
   .cb-status { min-height: 0; }
@@ -378,9 +379,10 @@ a.cta-item:nth-child(3) .cta-image img { transform: none; }
 }
 /* FAQ, stacked layout (below 1000 px): room between the question and its answer, tighter lines inside a paragraph */
 @media (max-width: 999px) {
-  .faq-list .faq-answer-inner { line-height: 1.28; }   /* 1.55 originally, 1.38 on 2026-10-05, tighter again on 2026-10-06 (owner) */
+  .faq-list .faq-answer-inner { line-height: 1.17; }   /* 1.55 originally, 1.38 on 2026-10-05, tighter again on 2026-10-06 (owner) */
   .faq-list .faq-answer-inner > :first-child { margin-top: calc(22 * var(--u)); }
-  .faq-list .faq-answer .faq-lead { line-height: 1.25; }   /* .faq-list: the page's own rules come later and would win otherwise */
+  .faq-list .faq-answer .faq-lead { line-height: 1.15; margin-bottom: calc(15.7 * var(--u)); }
+  .faq-list .faq-answer-inner > p:not(:last-child):not(.faq-lead) { margin-bottom: calc(13.6 * var(--u)); }   /* .faq-list: the page's own rules come later and would win otherwise */
 }
 /* Contact on tablets: a taller photo, the head stays in the frame */
 @media (min-width: 601px) and (max-width: 900px) {
@@ -895,7 +897,7 @@ header .lang-switch {
 .faq-page { padding: calc(118 * var(--u)) calc(35 * var(--u)) calc(50 * var(--u)); }
 .faq-head { text-align: center; margin-bottom: calc(78 * var(--u)); }
 .faq-title { font-size: calc(46 * var(--u)); font-weight: 800; line-height: 1; letter-spacing: calc(-0.5 * var(--u)); text-transform: uppercase; }
-.faq-subtitle { font-size: calc(19 * var(--u)); font-weight: 700; line-height: 1.2; text-transform: uppercase; margin-top: calc(8 * var(--u)); }
+.faq-subtitle { font-size: calc(15 * var(--u)); font-weight: 500; line-height: 1.2; text-transform: uppercase; margin-top: calc(8 * var(--u)); }
 
 .faq-item { border-top: calc(1 * var(--u)) solid rgba(255, 255, 255, 0.32); padding: calc(10 * var(--u)) 0; }
 .faq-row { display: flex; flex-direction: column; transition: opacity 0.45s ease; }
@@ -908,10 +910,10 @@ header .lang-switch {
 .faq-answer { order: 3; display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.5s ease; }
 .js .faq-answer { grid-template-rows: 0fr; }
 .js .faq-item.is-open .faq-answer { grid-template-rows: 1fr; }
-.faq-answer-inner { overflow: hidden; min-height: 0; font-size: calc(14.5 * var(--u)); line-height: 1.55; color: #d9d9d9; }
+.faq-answer-inner { overflow: hidden; min-height: 0; font-size: calc(14.5 * var(--u)); line-height: 1.33; color: #d9d9d9; }
 .faq-answer-inner > :last-child { margin-bottom: calc(18 * var(--u)); }
-.faq-answer p { margin: 0 0 calc(12 * var(--u)); }
-.faq-answer .faq-lead { font-size: calc(17 * var(--u)); font-weight: 700; line-height: 1.35; color: #fff; margin-bottom: calc(14 * var(--u)); }
+.faq-answer p { margin: 0 0 calc(15.2 * var(--u)); }
+.faq-answer .faq-lead { font-size: calc(17 * var(--u)); font-weight: 700; line-height: 1.21; color: #fff; margin-bottom: calc(16.4 * var(--u)); }
 .faq-steps { list-style: none; margin: 0 0 calc(12 * var(--u)); padding: 0; counter-reset: step; }
 .faq-steps li { counter-increment: step; margin-bottom: calc(7 * var(--u)); }
 .faq-steps li::before { content: counter(step) ". "; font-weight: 700; color: #fff; }
@@ -970,13 +972,25 @@ footer { width: 100%; color: #fff; padding: calc(15 * var(--u)) calc(20 * var(--
   .faq-page { padding: calc(96 * var(--u)) calc(20 * var(--u)) calc(30 * var(--u)); }
   .faq-head { margin-bottom: calc(44 * var(--u)); }
   .faq-title { font-size: calc(30 * var(--u)); }
-  .faq-subtitle { font-size: calc(13 * var(--u)); }
+  .faq-subtitle { font-size: calc(11 * var(--u)); }
   .faq-symbol { width: calc(24 * var(--u)); margin-top: calc(30 * var(--u)); }
   .footer-content p { font-size: calc(8 * var(--u)); }
 }
 @media (prefers-reduced-motion: reduce) {
   .faq-image, .faq-image img, .faq-answer, .faq-row { transition: none !important; }
 }
+</style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
 </style>
 </head>
 <body>
@@ -1023,7 +1037,7 @@ footer { width: 100%; color: #fff; padding: calc(15 * var(--u)) calc(20 * var(--
 <main id="main" tabindex="-1" class="faq-page">
   <div class="faq-head">
     <h1 class="faq-title">Let’s clear the air.</h1>
-    <p class="faq-subtitle">Your legit questions. Our honest answers.</p>
+    <p class="faq-subtitle">Your legit questions, our honest answers</p>
   </div>
 
   <div class="faq-list" id="faqList">
@@ -1069,7 +1083,7 @@ footer { width: 100%; color: #fff; padding: calc(15 * var(--u)) calc(20 * var(--
       <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
         <div class="faq-answer-inner">
 <p class="faq-lead">Sometimes we don't dare knock on an agency's door, afraid we'll seem out of place.</p>
-<p>We tell ourselves our project is too much, not enough, too "this" not enough "that" to deserve real support. Let us put your mind at ease right away: at Maddama, what matters most is helping you overcome your challenges. Our job is to find the right solutions to unblock your path and help your brand keep thriving until it reaches its full potential, seamlessly. Here, there's no "too big," no "too small," no "too shiny" or "too niche": everyone's welcome.</p>
+<p>We tell ourselves our project is too "this", not enough "that" to deserve a real support. Let us put your mind at ease right away: at Maddama, what matters most is helping you overcome your challenges. Our job is to find the right solutions to unblock your path and help your brand keep thriving until it reaches its full potential, seamlessly. Here, there's no "too big," no "too small," no "too shiny" or "too niche": everyone's welcome.</p>
 <p>At Maddama, we love a good challenge, so whatever your project is, we'll be happy to help!</p>
         </div>
       </div>
@@ -1132,7 +1146,7 @@ footer { width: 100%; color: #fff; padding: calc(15 * var(--u)) calc(20 * var(--
   <div class="cb-inner">
     <div class="cb-intro">
       <h2 class="cb-title" id="cbTitle">Need a hand?</h2>
-      <p class="cb-text">Whether you have a brief ready to go, a question, or you're thinking through your project, this is the place to start.</p>
+      <p class="cb-text">Whether you have a brief ready to go or a question,<br>this is the place to start.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">

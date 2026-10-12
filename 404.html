@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found - Maddama</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <!-- seo:end -->
 <!-- fonts:start — Google Sans Flex (SIL Open Font License, self-hosted: no request to Google) -->
 <link rel="preload" href="/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -735,6 +735,18 @@ footer { width: 100%; color: #fff; padding: calc(15 * var(--u)) calc(20 * var(--
   .footer-content a { font-size: calc(8 * var(--u)); }
 }
 @media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) { .footer-content p { font-size: calc(8 * var(--u)); } }
+</style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
 </style>
 </head>
 <body>

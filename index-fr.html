@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="fr" href="https://maddama.fr/index-fr.html">
 <link rel="alternate" hreflang="en" href="https://maddama.fr/">
 <link rel="alternate" hreflang="x-default" href="https://maddama.fr/">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maddama">
 <meta property="og:title" content="Studio d’Artisans de marque - Stratégique + Créatif, basé à Paris">
@@ -193,6 +193,10 @@ header, header a, header button { transition-property: color, background-color, 
 header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button { color: #0a0a0a; }
 header.hdr-glass { background-color: rgba(10, 10, 10, 0.5); -webkit-backdrop-filter: blur(calc(18 * var(--u))) saturate(1.5); backdrop-filter: blur(calc(18 * var(--u))) saturate(1.5); border-bottom-color: rgba(255, 255, 255, 0.1); }
 header.hdr-glass.hdr-light { background-color: rgba(255, 255, 255, 0.62); border-bottom-color: rgba(0, 0, 0, 0.07); }
+header.hdr-logo-light .logo a, header.hdr-logo-light a.mobile-logo { color: #0a0a0a; }
+header.hdr-logo-dark .logo a, header.hdr-logo-dark a.mobile-logo { color: #fff; }
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-light .mobile-header-right .mobile-menu-toggle { color: #0a0a0a; }
+header.hdr-end-dark .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff; }
 /* header-style:end */
 /* lang-style:start — language switch (script at the end of the page) */
 html.lang-gate body { opacity: 0; }                                  /* nothing shows before the state is back in place */
@@ -212,11 +216,11 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
 /* contact band = footer of Home, Services, Case Studies, FAQ: black, white text */
 .contact-band { background: #000; color: #fff; padding: calc(64 * var(--u)) calc(70 * var(--u)); box-sizing: border-box; font-family: var(--font-base); text-align: left; width: 100%; align-self: stretch; }
 .contact-band * { box-sizing: border-box; }
-.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: center; gap: calc(70 * var(--u)); }
+.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: flex-end; gap: calc(70 * var(--u)); }
 .cb-intro { flex: 0 0 calc(340 * var(--u)); }
-.cb-title { font-size: calc(40 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
+.cb-title { font-size: calc(28 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
 .cb-text { font-size: calc(14 * var(--u)); line-height: 1.55; color: #cfcfcf; margin: 0; text-wrap: balance; text-wrap: pretty; }   /* no orphan word on the last line */
-.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0; }
+.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0 0 calc(-30 * var(--u)); }   /* the fields end level with the last line of the text (the status line below them takes the 34) */
 .cb-field { display: flex; flex-direction: column; min-width: 0; }
 .cb-sr { position: absolute; width: calc(1 * var(--u)); height: calc(1 * var(--u)); padding: 0; margin: calc(-1 * var(--u)); overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .cb-field input, .cb-field textarea { display: block; width: 100%; height: calc(36 * var(--u)); background: transparent; border: none; border-bottom: calc(1 * var(--u)) solid #8a8a8a; border-radius: 0; color: #fff; font-family: inherit; font-size: calc(15 * var(--u)); line-height: calc(20 * var(--u)); padding: calc(8 * var(--u)) 0; outline: none; transition: border-color 0.3s ease; }   /* like the Contact page: white text on a line (owner, 2026-10-04) */
@@ -242,8 +246,9 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-linkedin a { margin-top: calc(22 * var(--u)); }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
+  .cb-form { margin-bottom: 0; }
   .cb-intro { flex: none; }
-  .cb-title { font-size: calc(30 * var(--u)); }
+  .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
   .cb-submit { width: 100%; }
   .cb-status { min-height: 0; }
@@ -256,7 +261,7 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
 /* retours-1004:start — owner's feedback of 2026-10-04 (see audit/scripts/r14-retours-alice.mjs) */
 /* header: CONTACT on the right (35 from the edge, like the logo on the left), the language switch before it */
 body > header .lang-switch { right: calc(98 * var(--u)); }                         /* 17 px before CONTACT (28 until 2026-10-04, 40 % less) */
-body > header .boutique { animation-delay: 6.9s; }                  /* home: fades in after the rest of the menu */
+body > header .boutique { animation-delay: 1.5s; }                  /* home: fades in after the rest of the menu */
 html.no-intro body > header .boutique { animation-delay: 0s !important; }
 /* header bar: a fade (80 % at the top of the screen, 0 % at the bottom of the bar) instead of a solid strip */
 header.hdr-glass, header.hdr-glass.hdr-light { background-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom-color: transparent; }
@@ -288,6 +293,37 @@ a.cta-item:nth-child(3) .cta-image img { transform: none; }
   .final-section .contact-band { margin: 0 calc(-20 * var(--u)); width: auto; }
 }
 /* retours-1004:end */
+/* retours-1210:start — owner's feedback of 12 October 2026 */
+@media (min-width: 1025px), (min-width: 769px) and (pointer: fine) {
+  /* clients panel: the title 35 design px lower, the logos 20 lower (so 15 closer to the title) */
+  .they-trusted-us { position: relative; z-index: 1; top: calc(35 * var(--u)); }
+  .black-rect-slideup img.logo-desktop { position: relative; top: calc(20 * var(--u)); }
+  /* last screen: the symbol above the text (same gap as between the text and the pictures, which is tighter), no symbol
+     under the pictures, the contact band and the legal line moved up; the band's sentence on two lines */
+  .black-rect-slideup-2 .final-section { padding-top: calc(69 * var(--u)); }
+  .final-section .ambition-symbol-top { display: flex; margin-top: 0; }
+  .final-section .ambition-text { margin: calc(27 * var(--u)) 0; }
+  .final-section .ambition-symbol-bottom { display: none; }
+  .final-section .contact-band { padding-top: calc(47 * var(--u)); padding-bottom: calc(29 * var(--u)); }
+  .black-rect-slideup-2 .final-section { min-height: 100vh; min-height: 100dvh; }   /* scrolled to the end, the black always fills the screen (EN has fewer lines than FR) */
+  .final-section .contact-band { margin-top: auto; margin-bottom: auto; }   /* the band sits half way between the pictures and the legal line (free space shared above and below) */
+}
+@media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) {
+  /* phones: during the intro the pictures cover the whole screen (the toolbars of an iPhone change what 100svh means) and
+     nothing of the page shows underneath */
+  body.locked .hero { position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: auto; height: auto; z-index: 6; }
+  body.locked .hero ~ :not(.welcome-section) { visibility: hidden; }
+  /* FR / + appear once the stone logo has split (like the menu on a computer) */
+  html:not(.menu-on) .mobile-header-right { opacity: 0; pointer-events: none; }
+  .mobile-header-right { transition: opacity 0.6s ease 0.8s; }
+}
+/* the Services picture of the last screen: 30 points lower in the picture, so it sits higher in the frame (frame unchanged) */
+a.cta-item:nth-child(1) .cta-image img { object-position: 50% 80%; }
+/* last screen text: the middle paragraph in lower case (capital at the start of each sentence), the last one slightly smaller (test requested 12 Oct) */
+.ambition-text p:nth-child(2) { text-transform: none; }
+.ambition-text p:last-child { font-size: calc(12 * var(--u)); }
+@media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) { .ambition-text p:last-child { font-size: calc(8.5 * var(--u)); } }
+/* retours-1210:end */
 /* retours-2:start — owner's 2nd feedback deck (see audit/scripts/r15-retours2.mjs) */
 @media (max-width: 768px), (max-width: 1024px) and (pointer: coarse) {
   /* home: texts between the symbols away from the screen edges, no orphan words */
@@ -446,13 +482,15 @@ header .lang-switch {
 /* no intro (refresh or arrival on an anchor): the menu appears at once and the intro images leave without animation */
 html.no-intro header nav a, html.no-intro header .lang-switch { animation-delay: 0s !important; }
 html.no-intro .hero, html.no-intro .hero * { transition: none !important; }
-header nav a:nth-child(1) { animation-delay: 6.2s; }
-header nav a:nth-child(2) { animation-delay: 6.3s; }
-header nav a:nth-child(3) { animation-delay: 6.4s; }
-header nav a:nth-child(4) { animation-delay: 6.5s; }
-header nav a:nth-child(5) { animation-delay: 6.6s; }
-header nav a:nth-child(6) { animation-delay: 6.7s; }
-header .lang-switch { animation-delay: 6.8s; }
+header nav a:nth-child(1) { animation-delay: 0.8s; }
+header nav a:nth-child(2) { animation-delay: 0.9s; }
+header nav a:nth-child(3) { animation-delay: 1s; }
+header nav a:nth-child(4) { animation-delay: 1.1s; }
+header nav a:nth-child(5) { animation-delay: 1.2s; }
+header nav a:nth-child(6) { animation-delay: 1.3s; }
+header .lang-switch { animation-delay: 1.4s; }
+/* the menu appears once the logo has split in two (class menu-on, set by the script), then stays */
+html:not(.menu-on) body > header nav a, html:not(.menu-on) body > header .lang-switch, html:not(.menu-on) body > header .boutique { animation: none; opacity: 0; pointer-events: none; }
 
 /* ==========================================================
    HERO - SETS
@@ -907,6 +945,10 @@ header .lang-switch { animation-delay: 6.8s; }
 .carousel-track.is-paused {
   animation-play-state: paused;
 }
+/* Safari: while the panel waits below the screen, its animated track can be painted over the top of the page.
+   Hidden (still focusable) and paused until the panel starts to slide up. */
+.black-rect-slideup.is-offscreen { opacity: 0; }
+.black-rect-slideup.is-offscreen .carousel-track { animation-play-state: paused; }
 .carousel-content { position: relative; }
 .carousel-toggle {
   position: absolute;
@@ -2352,6 +2394,18 @@ footer {
 h1.maddama-reveal, h2.testimonial-label { font-size: inherit; font-weight: inherit; }
 .testimonial-archive { display: none; }
 </style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
+</style>
 </head>
 
 <body class="locked">
@@ -2432,17 +2486,17 @@ h1.maddama-reveal, h2.testimonial-label { font-size: inherit; font-weight: inher
 </div>
 
 <div class="welcome-section" id="welcomeSection">
-  <div class="welcome-to">WELCOME TO</div>
+  <div class="welcome-to">BIENVENUE À</div>
   <h1 class="maddama-reveal">
     <img src="images/LOGO-MADDAMA-NOIR.webp" alt="Maddama" decoding="async">
   </h1>
 
   <div class="maddama-baseline desktop-only">
-    Studio d'artisanat de marque où riment <br> précision stratégique et exigence créative.<br>
+    Studio d'artisanat de marque où riment <br> précision stratégique et exigence créative<br>
   </div>
 
   <div class="maddama-baseline mobile-only">
-    Studio d'artisanat de marque où riment <br> précision stratégique et exigence créative.<br>
+    Studio d'artisanat de marque où riment <br> précision stratégique et exigence créative<br>
   </div>
 </div>
 
@@ -2900,8 +2954,8 @@ Avec Alice à mes côtés, je sais que nous allons non seulement prendre beaucou
 <section class="contact-band" aria-labelledby="cbTitle">
   <div class="cb-inner">
     <div class="cb-intro">
-      <h2 class="cb-title" id="cbTitle">Besoin d'un<br>coup de main ?</h2>
-      <p class="cb-text">Que vous ayez un brief déjà prêt, une question ou que l'on réfléchisse à votre projet, c'est par ici que ça se fait.</p>
+      <h2 class="cb-title" id="cbTitle">Besoin d'un coup de main ?</h2>
+      <p class="cb-text">Que vous ayez un brief déjà prêt ou une question, c'est par ici que ça se fait.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">
@@ -2954,6 +3008,7 @@ function showSet(index) {
       element.classList.toggle('active', i === index);
     }
   });
+  if (window.maddamaHeaderUpdate) requestAnimationFrame(window.maddamaHeaderUpdate);
 }
 
 function startAutoplay() {
@@ -2998,7 +3053,7 @@ function triggerSplitAndReveal() {
   if (hasSplit) return;
   if (!autoplayFinished) return;
 
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
 
   // 🔒 On bloque le scroll pendant toute la durée du split/reveal
   body.style.overflow = 'hidden';
@@ -3054,6 +3109,19 @@ const lastSymbol = document.querySelectorAll('img[src*="SYMBOLE-NOIR"]');
 const symbolElement = lastSymbol[lastSymbol.length - 1];
 const body = document.body;
 const html = document.documentElement;
+
+// Safari: the clients panel waits below the screen (top: 100vh) while its track keeps animating, and Safari sometimes
+// paints that animated layer over the start of the page. Off-screen, the panel is made invisible and its track paused.
+(function () {
+  if (!blackRectSlideup) return;
+  function sync() {
+    const top = parseFloat(blackRectSlideup.style.top);
+    blackRectSlideup.classList.toggle('is-offscreen', !isMobile() && (isNaN(top) || top >= 99.9));
+  }
+  new MutationObserver(sync).observe(blackRectSlideup, { attributes: true, attributeFilter: ['style'] });
+  window.addEventListener('resize', sync);
+  sync();
+})();
 
 const ambitionSymbolTop = document.querySelector('.ambition-symbol-top');
 const ambitionSymbolBottom = document.querySelector('.ambition-symbol-bottom');
@@ -3130,7 +3198,7 @@ if (window.location.hash === '#about-hero') {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = true;
@@ -3183,7 +3251,7 @@ if (window.location.hash === '#welcomeSection') {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = false;
@@ -3222,7 +3290,7 @@ if (window.location.hash === '#testimonials') {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = true;
@@ -3547,7 +3615,7 @@ function resetToWelcomeState() {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = false;
@@ -3608,7 +3676,7 @@ function resetToAboutHeroState() {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = true;
@@ -3671,7 +3739,7 @@ function resetToTestimonialsState() {
   currentIndex = sets.length - 1;
   showSet(currentIndex);              // the last intro picture, already open: nothing covers the welcome screen
   autoplayFinished = true;
-  hasSplit = true;
+  hasSplit = true; html.classList.add('menu-on');
   scrollLocked = false;
   animationStarted = false;
   contentFullyVisible = true;
@@ -4347,12 +4415,40 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     return true;
   }
-  function toneAt(x, y) {
+  // Intro pictures: the sets ignore the pointer, so the page never "saw" them (white text on every picture). The real
+  // brightness of the picture behind the header (read from its pixels) decides the colour: black on a light picture.
+  var probe = document.createElement('canvas'); probe.width = 12; probe.height = 4;
+  var pctx = probe.getContext ? probe.getContext('2d', { willReadFrequently: true }) : null;
+  function frac(t) { return t === 'left' || t === 'top' ? 0 : (t === 'right' || t === 'bottom' ? 1 : (/%$/.test(t || '') ? parseFloat(t) / 100 : 0.5)); }
+  function pictureTone(img, x, h) {
+    if (!pctx || !img.naturalWidth || !img.complete) return null;
+    try {
+      var r = img.getBoundingClientRect(), nw = img.naturalWidth, nh = img.naturalHeight;
+      if (!r.width || !r.height) return null;
+      var s = Math.max(r.width / nw, r.height / nh), op = getComputedStyle(img).objectPosition.split(' ');
+      var offX = (nw * s - r.width) * frac(op[0]), offY = (nh * s - r.height) * frac(op[1]);
+      var rw = 140, x0 = Math.max(r.left, Math.min(x - rw / 2, r.right - rw));
+      pctx.clearRect(0, 0, 12, 4);
+      pctx.drawImage(img, (x0 - r.left + offX) / s, (0 - r.top + offY) / s, rw / s, h / s, 0, 0, 12, 4);
+      var d = pctx.getImageData(0, 0, 12, 4).data, sum = 0, n = 0;
+      for (var k = 0; k < d.length; k += 4) { sum += 0.2126 * d[k] + 0.7152 * d[k + 1] + 0.0722 * d[k + 2]; n++; }
+      return sum / n / 255 > 0.42 ? 'light' : 'dark';
+    } catch (e) { return null; }
+  }
+  function heroTone(hero, x, h) {
+    var active = hero.querySelector('.set.active'), imgs = active ? active.querySelectorAll('img') : [];
+    for (var i = 0; i < imgs.length; i++) {
+      var r = imgs[i].getBoundingClientRect();
+      if (r.width > 0 && x >= r.left && x < r.right) { var t = pictureTone(imgs[i], x, h); return t ? 'image-' + t : 'image'; }
+    }
+    return 'image';
+  }
+  function toneAt(x, y, h) {
     var els = document.elementsFromPoint(x, y);
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       if (el.closest('header') || el.classList.contains('skip-link') || !shown(el)) continue;
-      if (/^(IMG|VIDEO|PICTURE|CANVAS)$/.test(el.tagName)) return 'image';       // photos: white text on a dark bar
+      if (el.classList.contains('hero')) return heroTone(el, x, h);      if (/^(IMG|VIDEO|PICTURE|CANVAS)$/.test(el.tagName)) return 'image';       // photos: white text on a dark bar
       var cs = getComputedStyle(el);
       if (cs.backgroundImage && cs.backgroundImage !== 'none') return 'image';
       var m = cs.backgroundColor.match(/rgba?\(([^)]+)\)/);
@@ -4368,23 +4464,30 @@ document.addEventListener('DOMContentLoaded', function () {
     var h = 0;
     for (var i = 0; i < headers.length; i++) h = Math.max(h, headers[i].getBoundingClientRect().height);
     if (!h) return;
-    var w = window.innerWidth, y = h / 2, light = 0, image = 0;
-    [0.12, 0.5, 0.88].forEach(function (f) { var t = toneAt(w * f, y); if (t === 'light') light++; if (t === 'image') image++; });
+    var w = window.innerWidth, y = h / 2, light = 0, image = 0, tones = [];
+    [0.12, 0.5, 0.88].forEach(function (f) { var t = toneAt(w * f, y, h); tones.push(t); if (t === 'light' || t === 'image-light') light++; if (t.indexOf('image') === 0) image++; });
     var tone = light >= 2 ? 'light' : 'dark';
+    // on an intro picture the logo (left) and the phone's FR / + (right) each follow the part of the picture behind them
+    var logo = tones[0].indexOf('image-') === 0 ? tones[0].slice(6) : null, end = tones[2].indexOf('image-') === 0 ? tones[2].slice(6) : null;
+    if (tone === 'light') { if (logo) logo = 'light'; if (end) end = 'light'; }   // a mostly light picture: everything black
     // the bar shows once the page has moved, or when the header sits on a photo (a photo can be light or dark anywhere)
     var glass = ((window.scrollY || document.documentElement.scrollTop || 0) > 6 || image >= 2) && !document.body.classList.contains('locked');
-    var state = tone + (glass ? '+glass' : '');
+    var state = tone + (glass ? '+glass' : '') + '|' + logo + '|' + end;
     if (state === last) return;
     last = state;
     for (var j = 0; j < headers.length; j++) {
       headers[j].classList.toggle('hdr-light', tone === 'light');
       headers[j].classList.toggle('hdr-glass', glass);
+      headers[j].classList.toggle('hdr-logo-light', logo === 'light'); headers[j].classList.toggle('hdr-logo-dark', logo === 'dark');
+      headers[j].classList.toggle('hdr-end-light', end === 'light'); headers[j].classList.toggle('hdr-end-dark', end === 'dark');
     }
   }
   var queued = false;
   function queue() { if (queued) return; queued = true; requestAnimationFrame(function () { queued = false; update(); }); }
   ['scroll', 'resize', 'wheel', 'touchmove', 'keyup', 'click', 'load', 'transitionend'].forEach(function (ev) { window.addEventListener(ev, queue, { passive: true }); });
   setInterval(update, 350);   // panels of the home page move without a scroll event
+  window.maddamaHeaderUpdate = update;
+  Array.prototype.forEach.call(document.querySelectorAll('.hero img'), function (im) { im.addEventListener('load', queue); });
   update();
 })();
 </script>

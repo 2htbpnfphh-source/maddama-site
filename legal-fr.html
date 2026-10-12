@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="fr" href="https://maddama.fr/legal-fr.html">
 <link rel="alternate" hreflang="en" href="https://maddama.fr/legal.html">
 <link rel="alternate" hreflang="x-default" href="https://maddama.fr/legal.html">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maddama">
 <meta property="og:title" content="Mentions légales &amp; Politique de confidentialité | Maddama">
@@ -869,6 +869,18 @@ header .lang-switch {
   .legal-text { padding: 0; }
   .legal-text h2.legal-title { margin-top: calc(70 * var(--u)); }
 }
+</style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
 </style>
 </head>
 <body>

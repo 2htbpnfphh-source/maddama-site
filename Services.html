@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="fr" href="https://maddama.fr/Services-fr.html">
 <link rel="alternate" hreflang="en" href="https://maddama.fr/Services.html">
 <link rel="alternate" hreflang="x-default" href="https://maddama.fr/Services.html">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maddama">
 <meta property="og:title" content="Services: Intel, Foresight, Studio &amp; Lab | Maddama">
@@ -134,7 +134,7 @@
       "item": {
        "@type": "Service",
        "name": "Intel - Market, Insights & Trends",
-       "description": "Mastering the unknown: the erratic era - Strategic monitoring, Market & competition analysis, Target definition & consumers analysis (inc. personae), Consumers' interview, Customer journey, Trend report, Innovation report, Brand Audit (+ option: stakeholder / consumers interview), Strategic benchmark (product, service, campaign, competition).",
+       "description": "Making the Unknown Known - Strategic monitoring, Market & competition analysis, Target definition & consumers analysis (inc. personae), Consumers' interview, Customer journey, Trend report, Innovation report, Brand Audit (+ option: stakeholder / consumers interview), Strategic benchmark (product, service, campaign, competition).",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -146,7 +146,7 @@
       "item": {
        "@type": "Service",
        "name": "Foresight - Strategy & Innovation",
-       "description": "Take a step back to make three steps further - Brand Strategy, Activation / targeting strategy, Brand positioning & Brand platform, Brand / Portfolio Architecture, Blue Ocean exploration, Brand Adaptation (new market, audience), Future scenarios & needs anticipation.",
+       "description": "Take a step back to make three steps further - Brand Strategy, Activation / Targeting Strategy, Brand Positioning, Brand Platform, Brand Manifesto, Brand / Product Range Architecture, Blue Ocean Exploration, Brand Stretching (new market, new targets), Future Scenarios & Needs Anticipation.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -158,7 +158,7 @@
       "item": {
        "@type": "Service",
        "name": "Studio - Concepts & Visuals",
-       "description": "From brain to hands: shaping ideas into reality - Internal Communication & Employer Branding, External Communication & Advertising, Logo & Logo Animation, Graphic Design & Visual Identity, Branding / Rebranding, Development of Communication Assets, Brand Templates, Pitch Deck Creation (content & design), Brand Book & Brand Guidelines, Big Idea, Advertising & Activation Concept, Message Hierarchy, Motion Design & Video, Creative Brief.",
+       "description": "From brain to hands: shaping ideas into reality - Internal Communication & Employer Branding, External Communication & Advertising, Branding / Rebranding, Art Direction & Brand Asset Creation, Logo Creation & Animation, Pitch Deck Production (content & design), Brand Book & Graphic Guidelines, Big Idea & Key Visual, Advertising & Activation Concept, Messaging Hierarchy, Motion Design, Creative Brief.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -170,7 +170,7 @@
       "item": {
        "@type": "Service",
        "name": "Lab - Workshops",
-       "description": "Smarter together - Active participant workshop, Strategic / creative brainstorming, Workshop creation & moderation, Service / product innovation.",
+       "description": "Smarter together - Active, Collaborative Workshop Participant, Strategic / Creative Brainstorming, Workshop Design & Facilitation, Creative / Strategic / Innovation Workshop, Service / Product Innovation.",
        "provider": {
         "@id": "https://maddama.fr/#organization"
        }
@@ -286,11 +286,11 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
 /* contact band = footer of Home, Services, Case Studies, FAQ: black, white text */
 .contact-band { background: #000; color: #fff; padding: calc(64 * var(--u)) calc(70 * var(--u)); box-sizing: border-box; font-family: var(--font-base); text-align: left; width: 100%; align-self: stretch; }
 .contact-band * { box-sizing: border-box; }
-.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: center; gap: calc(70 * var(--u)); }
+.cb-inner { max-width: calc(1330 * var(--u)); margin: 0 auto; display: flex; align-items: flex-end; gap: calc(70 * var(--u)); }
 .cb-intro { flex: 0 0 calc(340 * var(--u)); }
-.cb-title { font-size: calc(40 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
+.cb-title { font-size: calc(28 * var(--u)); font-weight: 400; letter-spacing: calc(-0.5 * var(--u)); line-height: 1.1; margin: 0 0 calc(16 * var(--u)); color: #fff; text-transform: none; }
 .cb-text { font-size: calc(14 * var(--u)); line-height: 1.55; color: #cfcfcf; margin: 0; text-wrap: balance; text-wrap: pretty; }   /* no orphan word on the last line */
-.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0; }
+.cb-form { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; column-gap: calc(40 * var(--u)); row-gap: calc(14 * var(--u)); align-items: end; margin: 0 0 calc(-30 * var(--u)); }   /* the fields end level with the last line of the text (the status line below them takes the 34) */
 .cb-field { display: flex; flex-direction: column; min-width: 0; }
 .cb-sr { position: absolute; width: calc(1 * var(--u)); height: calc(1 * var(--u)); padding: 0; margin: calc(-1 * var(--u)); overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .cb-field input, .cb-field textarea { display: block; width: 100%; height: calc(36 * var(--u)); background: transparent; border: none; border-bottom: calc(1 * var(--u)) solid #8a8a8a; border-radius: 0; color: #fff; font-family: inherit; font-size: calc(15 * var(--u)); line-height: calc(20 * var(--u)); padding: calc(8 * var(--u)) 0; outline: none; transition: border-color 0.3s ease; }   /* like the Contact page: white text on a line (owner, 2026-10-04) */
@@ -316,8 +316,9 @@ html.lang-enter body { animation: lang-enter 0.24s ease; }
   .contact-linkedin a { margin-top: calc(22 * var(--u)); }
   .contact-band { padding: calc(48 * var(--u)) calc(20 * var(--u)); }
   .cb-inner { flex-direction: column; align-items: stretch; gap: calc(28 * var(--u)); }
+  .cb-form { margin-bottom: 0; }
   .cb-intro { flex: none; }
-  .cb-title { font-size: calc(30 * var(--u)); }
+  .cb-title { font-size: calc(21 * var(--u)); }
   .cb-form { grid-template-columns: minmax(0, 1fr); row-gap: calc(22 * var(--u)); }
   .cb-submit { width: 100%; }
   .cb-status { min-height: 0; }
@@ -1082,6 +1083,18 @@ footer {
 
 }
 </style>
+<style id="header-blend">
+/* header-blend:start - the header text inverts against whatever is behind it (original design); replaces the colour chosen by the script */
+header { mix-blend-mode: difference; }
+header, header a, header nav a, header button, header .logo a,
+header.hdr-light, header.hdr-light a, header.hdr-light nav a, header.hdr-light button,
+header.hdr-logo-light .logo a, header.hdr-logo-dark .logo a, header.hdr-logo-light a.mobile-logo, header.hdr-logo-dark a.mobile-logo,
+header.hdr-end-light .mobile-header-right .mobile-lang, header.hdr-end-dark .mobile-header-right .mobile-lang,
+header.hdr-end-light .mobile-header-right .mobile-menu-toggle, header.hdr-end-dark .mobile-header-right .mobile-menu-toggle { color: #fff !important; }
+header::before { display: none !important; }
+header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* header-blend:end */
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -1151,8 +1164,8 @@ footer {
         <img src="images/MOSAIC-INTEL.webp" alt="" class="service-image" loading="lazy" decoding="async">
         <div class="service-content">
             <h2 class="service-title">Intel - Market, Insights & Trends</h2>
-            <div class="service-subtitle">Mastering the unknown: the erratic era</div>
-            <p class="service-description">How can you know your path is right if you've never explored the alternatives? What if there is a better way? To be sure you are heading right toward your goal, we have to allow ourselves to lose ourselves into the infinite of possibilities. Like a couturier standing in front of an endless wall of fabrics searching for rarity, we need to see it all, feel it all, imagine every possible combination to be certain of making an enlightened choice.</p>
+            <div class="service-subtitle">Making the Unknown Known</div>
+            <p class="service-description">How can you be sure that this path is the right one if you have never explored the ones alongside it? And what if there were a better, more suitable way? To be certain you are heading straight toward your goal, we must first accept to lose ourselves in the infinite sea of possibilities. Just as the mosaic artist dares to venture among all the broken pieces, we must look at everything, assess everything, and imagine every possible arrangement in order to make an enlightened choice and create a meaningful work that resonates.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-1">Discover our tools →</p>
         </div>
     </div>
@@ -1193,12 +1206,14 @@ footer {
             <div class="tools-content">
                 <ul class="tools-list-items">
                     <li>Brand Strategy</li>
-                    <li>Activation / targeting strategy</li>
-                    <li>Brand positioning & Brand platform</li>
-                    <li>Brand / Portfolio Architecture</li>
-                    <li>Blue Ocean exploration</li>
-                    <li>Brand Adaptation (new market, audience)</li>
-                    <li>Future scenarios & needs anticipation</li>
+                    <li>Activation / Targeting Strategy</li>
+                    <li>Brand Positioning</li>
+                    <li>Brand Platform</li>
+                    <li>Brand Manifesto</li>
+                    <li>Brand / Product Range Architecture</li>
+                    <li>Blue Ocean Exploration</li>
+                    <li>Brand Stretching (new market, new targets)</li>
+                    <li>Future Scenarios & Needs Anticipation</li>
                 </ul>
             </div>
         </div>
@@ -1213,7 +1228,7 @@ footer {
             <h2 class="service-title">Studio - Concepts & Visuals</h2>
             <div class="service-subtitle">From brain to hands: shaping ideas into reality</div>
             <p class="service-description">Great ideas shouldn't just live rent free in your head. They deserve to become visuals, campaigns and experiences people can actually see & feel.
-Whether it's building a visual identity that finally feels like you, designing a campaign or concept that cuts through the noise or reconnecting with your audience through a rebrand that actually reflects who you've become: Studio is where the fabric gets cut, stitched & tailored into something real.</p>
+Whether it's crafting an identity that finally feels like you, designing a campaign or concept that cuts through the noise or reconnecting with your audience through a rebrand that actually reflects who you've become: Studio is where the fabric gets cut, stitched & tailored into something real.</p>
             <p class="tools-discover" role="button" tabindex="0" aria-expanded="false" aria-controls="service-details-3">Discover our tools →</p>
         </div>
     </div>
@@ -1224,17 +1239,15 @@ Whether it's building a visual identity that finally feels like you, designing a
                 <ul class="tools-list-items">
 <li>Internal Communication & Employer Branding</li>
 <li>External Communication & Advertising</li>
-<li>Logo & Logo Animation</li>
-<li>Graphic Design & Visual Identity</li>
 <li>Branding / Rebranding</li>
-<li>Development of Communication Assets</li>
-<li>Brand Templates</li>
-<li>Pitch Deck Creation (content & design)</li>
-<li>Brand Book & Brand Guidelines</li>
-<li>Big Idea</li>
+<li>Art Direction & Brand Asset Creation</li>
+<li>Logo Creation & Animation</li>
+<li>Pitch Deck Production (content & design)</li>
+<li>Brand Book & Graphic Guidelines</li>
+<li>Big Idea & Key Visual</li>
 <li>Advertising & Activation Concept</li>
-<li>Message Hierarchy</li>
-<li>Motion Design & Video</li>
+<li>Messaging Hierarchy</li>
+<li>Motion Design</li>
 <li>Creative Brief</li>
                 </ul>
             </div>
@@ -1258,10 +1271,11 @@ Whether it's building a visual identity that finally feels like you, designing a
             <div class="tools-label-details">TOOLS:</div>
             <div class="tools-content">
                 <ul class="tools-list-items">
-                    <li>Active participant workshop</li>
-                    <li>Strategic / creative brainstorming</li>
-                    <li>Workshop creation & moderation</li>
-                    <li>Service / product innovation</li>
+                    <li>Active, Collaborative Workshop Participant</li>
+                    <li>Strategic / Creative Brainstorming</li>
+                    <li>Workshop Design & Facilitation</li>
+                    <li>Creative / Strategic / Innovation Workshop</li>
+                    <li>Service / Product Innovation</li>
                 </ul>
             </div>
         </div>
@@ -1276,7 +1290,7 @@ Whether it's building a visual identity that finally feels like you, designing a
   <div class="cb-inner">
     <div class="cb-intro">
       <h2 class="cb-title" id="cbTitle">Need a hand?</h2>
-      <p class="cb-text">Whether you have a brief ready to go, a question, or you're thinking through your project, this is the place to start.</p>
+      <p class="cb-text">Whether you have a brief ready to go or a question,<br>this is the place to start.</p>
     </div>
     <form class="cb-form" data-contact="band">
       <div class="cb-field">
