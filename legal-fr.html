@@ -882,6 +882,29 @@ header::before { display: none !important; }
 header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 /* header-blend:end */
 </style>
+<!-- mesure:start -->
+<script>
+// Mesure d'audience PostHog, sans cookie ni rediffusion. Ne tourne que sur maddama.fr.
+(function () {
+  var KEY = 'phc_BEWLjfiTrorYbwvP2skjj2UHuM9PzqF5KTyGSJnRqqq8';
+  if (KEY === 'phc_A_REMPLACER' || !/^(www\.)?maddama\.fr$/.test(location.hostname)) return;
+  try { if (localStorage.getItem('maddama-sans-mesure')) return; } catch (e) {}
+  var s = document.createElement('script');
+  s.src = 'https://eu-assets.i.posthog.com/static/array.js';
+  s.async = true; s.crossOrigin = 'anonymous';
+  s.onload = function () {
+    posthog.init(KEY, {
+      api_host: 'https://eu.i.posthog.com',
+      cookieless_mode: 'always',
+      disable_session_recording: true,
+      disable_surveys: true,
+      respect_dnt: true
+    });
+  };
+  document.head.appendChild(s);
+})();
+</script>
+<!-- mesure:end -->
 </head>
 <body>
 <a class="skip-link" href="#main">Aller au contenu</a>
@@ -934,7 +957,7 @@ header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !importan
     <div class="legal-text">
 
 <h1 class="contact-title legal-title" id="legal">Mentions légales</h1>
-<p class="legal-updated">Dernière mise à jour : 28 septembre 2026</p>
+<p class="legal-updated">Dernière mise à jour : 26 décembre 2026</p>
 
 <h2>Éditeur du site</h2>
 <p>Le site maddama.fr (ci-après « le Site ») est édité par :</p>
@@ -969,7 +992,7 @@ Contact : <a href="mailto:abronchain@maddama.fr">abronchain@maddama.fr</a></p>
 <li>Nom de l'entreprise (facultatif)</li>
 <li>Contenu de votre message</li>
 </ul>
-<p>Nous ne collectons aucune autre donnée personnelle vous concernant de manière active. Le Site n'utilise pas de newsletter ni d'outil d'analyse d'audience à ce jour.</p>
+<p>Nous ne collectons aucune autre donnée personnelle vous concernant de manière active. Le Site n'utilise pas de newsletter. Il mesure son audience avec PostHog (voir la section 8) : pages vues, clics, provenance de la visite, type d'appareil et de navigateur.</p>
 
 <h3>3. Pourquoi collectons-nous ces données ?</h3>
 <p>Ces données sont collectées dans le but exclusif de :</p>
@@ -987,15 +1010,17 @@ Contact : <a href="mailto:abronchain@maddama.fr">abronchain@maddama.fr</a></p>
 <p>Ces données ne sont ni vendues, ni louées, ni transmises à des tiers à des fins commerciales.</p>
 
 <h3>6. Transfert de données hors Union européenne</h3>
-<p>Les prestataires techniques utilisés dans le cadre du traitement de vos données (EmailJS, Google Workspace, GitHub, Squarespace) sont susceptibles de stocker ou traiter des données sur des serveurs situés hors de l'Union européenne, notamment aux États-Unis.</p>
+<p>Les prestataires techniques utilisés dans le cadre du traitement de vos données (EmailJS, Google Workspace, GitHub, Squarespace, PostHog, dont les données de mesure sont hébergées dans l'Union européenne) sont susceptibles de stocker ou traiter des données sur des serveurs situés hors de l'Union européenne, notamment aux États-Unis.</p>
 <p>Ces prestataires s'engagent à respecter des standards de protection des données reconnus (clauses contractuelles types, certifications, etc.) conformément à la réglementation applicable.</p>
 
 <h3>7. Durée de conservation</h3>
 <p>Les données transmises via le formulaire de contact sont conservées pendant une durée maximale de 3 ans à compter de notre dernier échange, sauf demande de suppression anticipée de votre part.</p>
 
 <h3>8. Utilisons-nous des cookies ?</h3>
-<p>À ce jour, le Site n'utilise aucun cookie de suivi, publicitaire ou de mesure d'audience. Seuls des cookies strictement techniques, nécessaires au bon fonctionnement du Site (le cas échéant, liés à l'hébergement ou à la gestion du nom de domaine), peuvent être utilisés, sans nécessiter votre consentement au regard de la réglementation applicable.</p>
-<p>Cette politique sera mise à jour si le Site venait à intégrer, à l'avenir, des outils de mesure d'audience (tels que Google Analytics) ou des cookies non essentiels, accompagnés d'un bandeau de consentement approprié.</p>
+<p>Le Site mesure son audience avec PostHog, réglé sans cookie et sans enregistrement des visites. Ces statistiques servent uniquement à comprendre la fréquentation du Site et à l'améliorer (intérêt légitime). Elles sont conservées au maximum 25 mois. Vous pouvez vous y opposer avec le bouton ci-dessous (le choix est mémorisé dans ce navigateur).</p>
+<p><button type="button" style="font:inherit;color:inherit;background:none;border:1px solid currentColor;border-radius:999px;padding:8px 18px;cursor:pointer" onclick="try{localStorage.setItem('maddama-sans-mesure','1');this.textContent='Mesure désactivée'}catch(e){}">Ne pas mesurer mes visites</button></p>
+<p>Le Site n'utilise aucun cookie de suivi ou publicitaire. Seuls des cookies strictement techniques, nécessaires au bon fonctionnement du Site (le cas échéant, liés à l'hébergement ou à la gestion du nom de domaine), peuvent être utilisés, sans nécessiter votre consentement au regard de la réglementation applicable.</p>
+<p>Cette politique sera mise à jour si le Site venait à intégrer, à l'avenir, des cookies non essentiels, accompagnés d'un bandeau de consentement approprié.</p>
 
 <h3>9. Quels sont vos droits ?</h3>
 <p>Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez des droits suivants concernant vos données personnelles :</p>

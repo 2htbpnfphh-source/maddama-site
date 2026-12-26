@@ -993,6 +993,29 @@ header::before { display: none !important; }
 header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 /* header-blend:end */
 </style>
+<!-- mesure:start -->
+<script>
+// Mesure d'audience PostHog, sans cookie ni rediffusion. Ne tourne que sur maddama.fr.
+(function () {
+  var KEY = 'phc_BEWLjfiTrorYbwvP2skjj2UHuM9PzqF5KTyGSJnRqqq8';
+  if (KEY === 'phc_A_REMPLACER' || !/^(www\.)?maddama\.fr$/.test(location.hostname)) return;
+  try { if (localStorage.getItem('maddama-sans-mesure')) return; } catch (e) {}
+  var s = document.createElement('script');
+  s.src = 'https://eu-assets.i.posthog.com/static/array.js';
+  s.async = true; s.crossOrigin = 'anonymous';
+  s.onload = function () {
+    posthog.init(KEY, {
+      api_host: 'https://eu.i.posthog.com',
+      cookieless_mode: 'always',
+      disable_session_recording: true,
+      disable_surveys: true,
+      respect_dnt: true
+    });
+  };
+  document.head.appendChild(s);
+})();
+</script>
+<!-- mesure:end -->
 </head>
 <body>
 <script>document.documentElement.classList.add('js');</script>
@@ -1460,6 +1483,7 @@ header.hdr-glass, header.hdr-glass.hdr-light { background: transparent !importan
         page_origin: src, site_lang: 'en'
       }).then(function () {
         form.reset(); fit();
+        if (window.posthog && posthog.capture) posthog.capture('contact_envoye', { formulaire: kind });
         if (kind === 'page' && overlay && closeBtn) {
           lastBtn = btn;
           overlay.classList.add('show'); overlay.removeAttribute('inert'); closeBtn.focus();
