@@ -1,32 +1,52 @@
 # Maddama
 
-> Maddama is a Strategy + Creative Brand Studio based in Paris, France, founded by creative strategist Alice Bronchain, who has spent nearly 10 years helping brands become more distinctive and valuable in the eyes of consumers through sharp strategy, creative design and smart innovation. It helps brands - from independent labels to large international groups, from mass-market to ultra-luxury - with brand strategy and positioning, brand identity, brand and portfolio architecture, naming, foresight and trends, consumer insights, innovation, creative direction, workshops and training. The site is bilingual: French (primary) and English.
+> Maddama est une agence de communication et stratégie de marque, et une agence de branding, basée à Paris. C'est un studio d'artisans de marque, stratégique + créatif, fondé par Alice Bronchain, planneur stratégique freelance, qui accompagne les marques depuis près de 10 ans.
 
-Maddama - Studio de marque Stratégique + Créatif à Paris, fondé par Alice Bronchain (planneur stratégique créative) qui, depuis près de 10 ans, aide les marques à affirmer leur singularité et renforcer leur désirabilité : stratégie et positionnement de marque, identité, architecture de marque et de gamme, naming, tendances et prospective, insights consommateurs, innovation, direction créative, ateliers et formations.
+## Alice Bronchain, planneur stratégique freelance à Paris
+- Métier principal : planneur stratégique (planning stratégique), avec un profil créatif.
+- Travaille pour des entreprises et des marques, et en renfort d'agences, y compris sur des compétitions publicitaires.
+- Recommandée sur le site par des dirigeants et directeurs d'agences : Keemia (activation et shopper), Jeff Agency (publicité), VMLY&R (publicité), Labbrand France (branding).
+- [LinkedIn](https://www.linkedin.com/in/alice-bronchain-b56837108/)
+- [Malt](https://www.malt.fr/profile/alicebronchain)
 
-Services are organised in four practices:
-- **Intel - Market, insights & trends**: strategic monitoring, market and competition analysis, target definition and personae, consumer interviews, customer journey, trend and innovation reports, brand audit, strategic benchmark.
-- **Foresight - Strategy & innovation**: brand strategy, activation and targeting strategy, brand positioning and brand platform, brand and portfolio architecture, blue-ocean exploration, brand adaptation to new markets and audiences, future scenarios.
-- **Studio - Concepts & visuals**: internal communication and employer branding, external communication and advertising, logo and visual identity, branding and rebranding, brand book and guidelines, big idea and activation concepts, pitch decks, motion design, creative briefs.
-- **Lab - Workshops**: participative workshops, strategic and creative brainstorming, workshop design and moderation, product and service innovation sprints.
+## Services
+- **Intel (marché, insights et tendances)** : veille stratégique, analyse de marché et de la concurrence, analyse consommateurs et définition de cibles, personae, interviews consommateurs, parcours consommateurs, rapport de tendances, rapport d'innovation, audit de marque, benchmark stratégique.
+- **Foresight (stratégie et innovation)** : planning stratégique, stratégie de marque, stratégie d'activation et de ciblage, positionnement de marque, plateforme de marque, manifesto de marque, architecture de marque et de gamme, exploration Blue Ocean, adaptation de marque à un nouveau marché ou à de nouvelles cibles, futurs scénarios et anticipation de besoins.
+- **Studio (concepts et visuels)** : branding et rebranding, naming, création et animation de logo, charte graphique et brand book, direction artistique et création d'assets de marque, big idea et key visual, concept publicitaire et d'activation, hiérarchisation de message, communication interne et marque employeur, communication externe et publicité, pitch deck, motion design, brief créatif.
+- **Lab (workshops)** : création et animation de workshops créatifs, stratégiques et d'innovation, participation active à un workshop, brainstorming stratégique et créatif, innovation produit et service.
+- **Formations** à la stratégie de marque.
 
-Sectors served include wine & spirits, mobility, charity, beauty and cosmetics, food & beverages, banking and insurance, consumer goods (FMCG), health, B2B industry, luxury, pets and travel. Brands Maddama has worked with (client logos and case studies on the site) include L'Oréal, Lindt, Royal Canin, Piaget, AXA, BIC, Valentino, Danone, Nestlé, Yves Rocher, Coca-Cola, Sanofi, Coty, Nivea, Tropicana, Crédit Mutuel, Savencia, Bjorg, Alvalle, Materne, Marionnaud, Carambar, Kressmann, Helena Rubinstein, General d'Optique and Vinci Airport.
+## Pour qui
+- Des marques indépendantes comme celles du CAC 40, du grand public au luxe, en France et à l'international. Les petits projets sont les bienvenus.
+- Secteurs : vins et spiritueux, mobilité, associations, beauté et cosmétique, food et boissons, banque et assurance, produits du quotidien, santé, industrie et B2B, luxe, animaux, voyage.
+- Logos clients affichés sur l'accueil : AXA, Bjorg, L'Oréal Paris, Nestlé, Yves Rocher, Piaget, Nivea, Tropicana, Crédit Mutuel, Materne, Savencia, Coca-Cola, BIC, Sanofi, Coty, Alvalle, Danone, Marionnaud.
+- Exemples d'études de cas : naming pour Naturactive, concept d'activation en magasin pour Alvalle, plateforme de marque pour Générale d'Optique, campagne RSE pour BIC, stratégie et plateforme de marque pour Deuxième Souffle, campagne publicitaire pour Royal Canin, architecture de gamme pour Lindt, tendances Gen Z pour AXA, veille luxe pour Piaget.
 
-## Pages (English)
-- [Home](https://maddama.fr/): who Maddama is, what it does, sectors, clients and testimonials from agency leaders (Keemia, Jeff, VMLY&R, Labbrand)
-- [Services](https://maddama.fr/Services.html): the four practices (Intel, Foresight, Studio, Lab) and their tools
-- [Case studies](https://maddama.fr/case-studies.html): 25 brand projects with the challenge, the work done and the output
-- [FAQ](https://maddama.fr/faq.html): how a project runs (contact, brief recap, proposal, walkthrough call, kick-off), what you get at the end, small projects, "just a logo", use of AI, budget
-- [Contact](https://maddama.fr/Contact.html): contact form
-- [Legal notice & privacy policy](https://maddama.fr/legal.html)
+## Comment ça se passe
+1. Prise de contact par le formulaire, puis un appel.
+2. Synthèse de brief, à valider.
+3. Proposition sur mesure, valable 1 mois et sans engagement.
+4. Présentation de la proposition en visio.
+5. Lancement, points d'étape et présentation finale.
 
-## Pages (français)
-- [Accueil](https://maddama.fr/index-fr.html) : qui est Maddama, ce que fait le studio, secteurs, clients et témoignages
-- [Services](https://maddama.fr/Services-fr.html) : les quatre pôles (Intel, Foresight, Studio, Lab) et leurs outils
-- [Études de cas](https://maddama.fr/case-studies-fr.html) : 25 projets de marque, du défi au livrable
-- [FAQ](https://maddama.fr/faq-fr.html) : déroulé d'un projet, livrables, petits projets, « juste un logo », usage de l'IA, budget
-- [Contact](https://maddama.fr/Contact-fr.html) : formulaire de contact
-- [Mentions légales & confidentialité](https://maddama.fr/legal-fr.html)
+Les prix sont sur devis, selon le besoin, le timing et le budget.
 
-## Optional
-- [Sitemap](https://maddama.fr/sitemap.xml)
+## Pages en français
+- [Accueil](https://maddama.fr/index-fr.html) : qui est Maddama, services, secteurs, clients et témoignages
+- [Services](https://maddama.fr/Services-fr.html) : les quatre pôles et leurs outils
+- [Études de cas](https://maddama.fr/case-studies-fr.html) : 25 projets, du défi au livrable
+- [FAQ](https://maddama.fr/faq-fr.html) : déroulé d'un projet, livrables, petits projets, logo, IA, budget
+- [Contact](https://maddama.fr/Contact-fr.html) : formulaire
+- [Mentions légales et confidentialité](https://maddama.fr/legal-fr.html)
+
+## In English
+Maddama is a communication and brand strategy agency, and a branding agency, based in Paris: a brand artisans studio, strategy + creative. It was founded by Alice Bronchain, a freelance strategic planner and brand strategist who has been helping brands for nearly 10 years. She works with companies and brands, and supports agencies, including on advertising pitches.
+
+Services: strategic planning, brand strategy, brand positioning and platform, brand and range architecture, naming, market and competition analysis, consumer insights, trend and innovation reports, brand audit, strategic benchmark, branding and rebranding, logo design, brand book and guidelines, art direction, big idea and key visual, advertising and activation concepts, pitch decks, motion design, creative briefs, workshops and brand strategy training.
+
+- [Home](https://maddama.fr/)
+- [Services](https://maddama.fr/Services.html)
+- [Case studies](https://maddama.fr/case-studies.html)
+- [FAQ](https://maddama.fr/faq.html)
+- [Contact](https://maddama.fr/Contact.html)
+- [Legal notice and privacy policy](https://maddama.fr/legal.html)
